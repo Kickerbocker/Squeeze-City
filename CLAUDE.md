@@ -16,10 +16,10 @@ A personal browser game, mobile-first. It is a spiritual successor to Lemonade T
 - **Game design knowledge base:** `docs/research/KNOWLEDGE.md` (what we know about any strategy, sim or idle game; updated as we learn)
 
 ## Skills
-Three skills in `.claude/skills/` cover the work in order. Use the one that matches what you are doing.
-- `game-research` when a design question has no confident answer yet
-- `game-design` when deciding what the game should do
-- `game-build-verify` when writing code, changing numbers or checking a build
+Three skills from the kit plugin (`Kickerbocker/App-Development`, named `kit:<name>`) cover the work in order. Use the one that matches what you are doing.
+- `kit:game-research` when a design question has no confident answer yet
+- `kit:game-design` when deciding what the game should do
+- `kit:game-build-verify` when writing code, changing numbers or checking a build (start a playtest review from `npm run playlog -- docs/playtests/<file>.json` when there is a play log)
 
 ## Stack
 - TypeScript (strict), Vite, Vitest
