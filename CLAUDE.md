@@ -53,7 +53,7 @@ scripts/
 - Before each milestone, read the relevant GDD sections, propose a short plan, and wait for approval.
 - Every sim formula gets unit tests. `npm test` must pass before you say something is done.
 - After any sim or config change, run `npm run balance` and `npm run audit` and report both. Balance checks pacing; the audit checks that the player's choices and purchases matter.
-- Work on a branch and open a pull request. `main` deploys the live game.
+- Work on a branch, open a pull request, and merge it yourself when `npm test`, `npm run balance`, `npm run audit` and `npm run build` pass (Benjamin, 2026-12-12: Claude pushes to `main` so he never has to do it on GitHub). `main` deploys the live game, so merge only green work.
 - Commit at every green step, with clear messages.
 - Build only what the GDD and the milestone's spec specify. Put new ideas in `docs/LATER.md`.
 - If the GDD is ambiguous, pick the simplest option and log it in `docs/DECISIONS.md`.
