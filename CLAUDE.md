@@ -21,6 +21,8 @@ Three skills from the kit plugin (`Kickerbocker/App-Development`, named `kit:<na
 - `kit:game-design` when deciding what the game should do
 - `kit:game-build-verify` when writing code, changing numbers or checking a build (start a playtest review from `npm run playlog -- docs/playtests/<file>.json` when there is a play log)
 
+Research runs in a cycle (Benjamin, 2026-12-13, all repos): research a new kind of task first, then have a separate reviewer find the gaps, research the ones that would change a decision, and give the note a re-check date (`kit:research-first`, `CYCLE.md`). Claude and Gemini improve each other's work (`kit:gemini-teammate`, `IMPROVE.md`).
+
 ## Stack
 - TypeScript (strict), Vite, Vitest
 - Phaser 3 for the day scene only
